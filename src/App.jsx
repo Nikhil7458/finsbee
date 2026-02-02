@@ -247,7 +247,7 @@ export default function Page() {
   useEffect(() => {
     if (yesPressed && noCount < 4 && !popupShown) {
       Swal.fire({
-        title: `I love you sooo much, Mridul!!! ❤️🥰
+        title: `I love you sooo much, Babu!!! ❤️🥰
 You’ve completely stolen my heart and made it yours. 💖
 Par batao na… itni pyaari ladki aur itni jaldi haan? 😍
 Thode se aur nakhre, thoda sa aur mujhe tarpaao na…
@@ -278,7 +278,7 @@ Har pal tumhara intezaar karna bhi toh pyaar ka sabse khoobsurat ehsaas hota hai
   useEffect(() => {
     if (yesPressed && noCount > 3 && !yespopupShown) {
       Swal.fire({
-        title: `I love you so much, Mridul ❤️ You are my everything—my joy, my peace, my forever. Every moment with you becomes a priceless memory, and my heart beats only for you. Will you be the love of my life forever?” 💖`,
+        title: `I love you so much, Babu ❤️ You are my everything—my joy, my peace, my forever. Every moment with you becomes a priceless memory, and my heart beats only for you. Will you be the love of my life forever?” 💖`,
         width: 800,
         padding: "2em",
         color: "#716add",
@@ -298,7 +298,7 @@ Har pal tumhara intezaar karna bhi toh pyaar ka sabse khoobsurat ehsaas hota hai
   useEffect(() => {
     if (noCount == 25) {
       Swal.fire({
-        title: `Mridul, my love for you is endless, like stars lighting the sky just for you 🌟 Even if unnoticed, I’ll wait patiently, proving every day you’re my everything ❤️ Press ‘Yes’ and let’s write our forever—because true love only grows stronger with time 🥰✨`,
+        title: `Babu, my love for you is endless, like stars lighting the sky just for you 🌟 Even if unnoticed, I’ll wait patiently, proving every day you’re my everything ❤️ Press ‘Yes’ and let’s write our forever—because true love only grows stronger with time 🥰✨`,
         width: 850,
         padding: "2em",
         color: "#716add",
@@ -397,7 +397,7 @@ const Footer = () => {
   return (
     <a
       className="fixed bottom-2 right-2 backdrop-blur-md opacity-80 hover:opacity-95 border p-1 rounded border-rose-300"
-      href="https://github.com/MukuSaini07"
+      href="https://github.com/NikhilSaini07"
       target="_blank"
       rel="noopener noreferrer"
     >
@@ -405,7 +405,7 @@ const Footer = () => {
       <span role="img" aria-label="heart">
         ❤️
       </span>
-      {" "}by Muku
+      {" "}by Nikhil
     </a>
   );
 };
